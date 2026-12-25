@@ -1,4 +1,4 @@
-// SLow queries over time (bucketsize = 1 hour)
+// Slow queries over time (bucketsize = 1 hour)
 let _city = dynamic(null);
 let _startTime = ago(7d);
 let _endTime = now();
